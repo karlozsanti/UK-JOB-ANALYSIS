@@ -1,0 +1,39 @@
+skill,count,category
+data science,178,Other
+machine learning,165,AI & ML
+artificial intelligence,145,AI & ML
+data engineering,66,Data Engineering
+python,54,Traditional
+llm,45,AI & ML
+sql,44,Traditional
+power bi,41,Traditional
+azure,37,Cloud & Engineering
+mlops,26,AI & ML
+aws,26,Cloud & Engineering
+excel,25,Traditional
+databricks,20,Cloud & Engineering
+r,20,Traditional
+etl,18,Data Engineering
+dbt,11,Data Engineering
+nlp,10,AI & ML
+gcp,10,Cloud & Engineering
+kubernetes,9,Cloud & Engineering
+docker,8,Cloud & Engineering
+snowflake,8,Cloud & Engineering
+big data,7,Data Engineering
+computer vision,6,AI & ML
+deep learning,6,AI & ML
+tableau,5,Traditional
+spark,5,Cloud & Engineering
+data warehousing,5,Traditional
+pytorch,5,AI & ML
+tensorflow,4,AI & ML
+airflow,4,Data Engineering
+sas,2,Traditional
+data visualization,2,Traditional
+git,2,Data Engineering
+scikit-learn,2,AI & ML
+data mining,0,Traditional
+keras,0,AI & ML
+hadoop,0,Cloud & Engineering
+scala,0,Data Engineering
